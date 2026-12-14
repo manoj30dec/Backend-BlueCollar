@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "nodenext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true, //TypeScript compiler option in tsconfig.json that enables smooth interoperability between CommonJS modules and ES6 modules.
+    "skipDefaultLibCheck": true,
+    "forceConsistentCasingInFileNames": true, //"forceConsistentCasingInFileNames": true tells the compiler to require exact letter-case matches when you import or reference a file
+    "rewriteRelativeImportExtensions": true,
+    "declaration": true, //tells the TypeScript compiler to generate .d.ts type declaration files for every TypeScript or JavaScript file in your project
+    "sourceMap": true, //tells the TypeScript compiler (tsc) to generate .js.map files alongside your compiled JavaScript (.js) files
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_module", "dist"]
+}
